@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Our Products — Impact Inc.</title>
+<meta name="description" content="Browse our curated collection of products designed to make an impact." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="brand">Impact Inc.</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="index.html#share">Share</a>
+    <div class="cart-wrap">
+      <button type="button" id="cartToggle" class="cart-btn" aria-haspopup="true" aria-expanded="false">
+        Cart <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <div class="cart-dropdown" id="cartDropdown" hidden>
+        <h4>Your cart</h4>
+        <ul class="cart-items" id="cartItems"></ul>
+        <p class="cart-empty" id="cartEmpty">Your cart is empty.</p>
+        <div class="cart-footer">
+          <div class="cart-total">Total: <span id="cartTotal">$0</span></div>
+          <button type="button" class="btn-primary" id="checkoutBtn" disabled>Checkout</button>
+        </div>
+        <p class="success" id="checkoutSuccess" hidden>Thanks! Your order was placed.</p>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="products">
+  <h1>Our products</h1>
+  <p class="lede">A small, considered collection — built with the same care our customers rave about.</p>
+
+  <div class="product-grid">
+    <article class="product-card" data-id="vessel-set" data-name="Vessel Set" data-price="89">
+      <img src="assets/products.jpg" alt="Ceramic vessel set" loading="lazy" />
+      <div class="body">
+        <h3>Vessel Set</h3>
+        <p>A trio of hand-finished ceramic vessels in muted pastels.</p>
+        <span class="price">$89</span>
+        <button type="button" class="btn-primary add-to-cart">Add to cart</button>
+      </div>
+    </article>
+    <article class="product-card" data-id="prism-objects" data-name="Prism Objects" data-price="129">
+      <img src="assets/thanks.jpg" alt="Prism objects" loading="lazy" />
+      <div class="body">
+        <h3>Prism Objects</h3>
+        <p>Iridescent glass blocks that catch light from every angle.</p>
+        <span class="price">$129</span>
+        <button type="button" class="btn-primary add-to-cart">Add to cart</button>
+      </div>
+    </article>
+    <article class="product-card" data-id="sphere-accent" data-name="Sphere Accent" data-price="64">
+      <img src="assets/hero.jpg" alt="Sphere accent" loading="lazy" />
+      <div class="body">
+        <h3>Sphere Accent</h3>
+        <p>A sculptural peach sphere — a calm focal point for any room.</p>
+        <span class="price">$64</span>
+        <button type="button" class="btn-primary add-to-cart">Add to cart</button>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div>
+    <strong>Impact Inc.</strong><br />
+    123 Anywhere St.<br />
+    Any City, ST 12345
+  </div>
+  <div>
+    Tel: 123-456-789<br />
+    Email: hello@reallygreatsite.com<br />
+    Social: @reallygreatsite
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
